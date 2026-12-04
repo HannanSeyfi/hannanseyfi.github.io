@@ -586,6 +586,10 @@ li+li {
   gap:45px;
   padding-bottom:40px;
 }
+.contact-row > div {
+  flex:1;
+  min-width:0;
+}
 .contact-row .eyebrow {
   margin-bottom:13px;
 }
@@ -593,13 +597,15 @@ li+li {
   font-size:2.4rem;
 }
 .contact-row p:last-child {
+  max-width:65ch;
   font-size:.9rem;
   color:var(--muted);
   margin:0;
 }
 .contact-link {
   font-size:clamp(.94rem,1.7vw,1.3rem);
-  word-break:break-word;
+  flex-shrink:0;
+  white-space:nowrap;
   text-decoration:none;
   padding-bottom:8px;
   border-bottom:1px solid var(--green);

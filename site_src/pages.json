@@ -1,5 +1,5 @@
 [
-  {"slug":"home", "path":"/", "title":"Hannan Seyfi | LLM Unlearning & Trustworthy AI", "description":"Hannan Seyfi is an AI researcher with an MSc in Computer Engineering from Khatam University, working on LLM unlearning, model editing, and trustworthy AI. Seeking PhD opportunities."},
+  {"slug":"home", "path":"/", "title":"Hannan Seyfi (حنان سیفی) | LLM Unlearning & Trustworthy AI", "description":"Hannan Seyfi (حنان سیفی) is an AI researcher with an MSc in Computer Engineering from Khatam University, working on LLM unlearning, model editing, and trustworthy AI. Seeking PhD opportunities."},
   {"slug":"research", "path":"/research/", "title":"Research | Hannan Seyfi", "description":"Hannan Seyfi’s research on machine unlearning and language models, including a paper on numerical anchoring in Qwen3 accepted for presentation at ICSPIS 2026."},
   {"slug":"projects", "path":"/projects/", "title":"Software Projects | Hannan Seyfi", "description":"Selected software projects by Hannan Seyfi: VidFetch for Android, RemoteDeck for Windows, and the Sibil Unity game."},
   {"slug":"experience", "path":"/experience/", "title":"Experience & Education | Hannan Seyfi", "description":"Hannan Seyfi's education, teaching and academic leadership, industry experience, presentations, and technical skills."},

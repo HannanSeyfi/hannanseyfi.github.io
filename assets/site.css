@@ -312,6 +312,14 @@ li+li {
   font-size:clamp(3.8rem,7vw,6.35rem);
   margin-bottom:1.25rem;
 }
+.persian-name {
+  display:block;
+  width:fit-content;
+  margin-top:.4rem;
+  color:var(--muted);
+  font:1.35rem/1.5 var(--sans);
+  letter-spacing:normal;
+}
 .hero-statement {
   font-family:var(--serif);
   font-size:clamp(1.45rem,2.5vw,2rem);

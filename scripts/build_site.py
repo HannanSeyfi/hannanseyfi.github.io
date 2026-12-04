@@ -16,7 +16,7 @@ def build():
     pages = json.loads((SOURCE / "pages.json").read_text(encoding="utf-8"))
     layout = Template((SOURCE / "layout.html").read_text(encoding="utf-8"))
     person = {"@context": "https://schema.org", "@type": "Person", "name": "Hannan Seyfi",
-              "url": URL + "/", "image": URL + "/picture.jpg",
+              "alternateName": "حنان سیفی", "url": URL + "/", "image": URL + "/picture.jpg",
               "email": "mailto:hannanseyfi0@gmail.com", "jobTitle": "AI researcher",
               "affiliation": {"@type": "CollegeOrUniversity", "name": "Khatam University"},
               "sameAs": ["https://github.com/HannanSeyfi", "https://www.linkedin.com/in/HannanSeyfi"],

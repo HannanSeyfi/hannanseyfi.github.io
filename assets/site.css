@@ -1,4 +1,9 @@
 @charset "UTF-8";
+@font-face {
+  font-family:Vazirmatn;
+  src:url('/assets/fonts/vazirmatn/Vazirmatn-NL-Regular.woff2') format('woff2');
+  font-display:swap;
+}
 :root {
   --paper:#f6f5f0;
   --ink:#242b27;
@@ -311,14 +316,6 @@ li+li {
 .hero h1 {
   font-size:clamp(3.8rem,7vw,6.35rem);
   margin-bottom:1.25rem;
-}
-.persian-name {
-  display:block;
-  width:fit-content;
-  margin-top:.4rem;
-  color:var(--muted);
-  font:1.35rem/1.5 var(--sans);
-  letter-spacing:normal;
 }
 .hero-statement {
   font-family:var(--serif);
@@ -958,6 +955,11 @@ li+li {
 }
 .cv-intro .lead {
   font-size:1.2rem;
+}
+.cv-intro [lang="fa"] {
+  font-family:Vazirmatn,Tahoma,sans-serif;
+  letter-spacing:normal;
+  white-space:nowrap;
 }
 .cv-layout {
   display:grid;

@@ -915,6 +915,9 @@ li+li {
   font-size:.88rem;
   margin:0;
 }
+.talk-group + .talk-group {
+  margin-top:24px;
+}
 .talk-list {
   list-style:none;
   padding:0;

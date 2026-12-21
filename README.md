@@ -33,8 +33,8 @@ Open `http://127.0.0.1:8000/`. Check the homepage and the research, projects, ex
 
 ## CV updates
 
-The website was synchronized with Overleaf CV version 8 on 3 December 2026. Replace `Hannan_Seyfi_CV.pdf` and the legacy `resume.pdf` with the same new PDF, update the HTML content, and revise the visible update date in the shared layout and CV introduction.
+The downloadable CV and conference presentation details were synchronized with Overleaf on 21 December 2026. Replace `Hannan_Seyfi_CV.pdf` and the legacy `resume.pdf` with the same new PDF, update the HTML content, and revise the visible update date in the shared layout and CV introduction.
 
 The existing `/projects/`, `/resume/`, `/Hannan_Seyfi_CV.pdf`, and `/resume.pdf` URLs remain available. `/resume/` now provides an accessible HTML CV with view and download links.
 
-The thesis results and the ICSPIS 2026 conference paper appear in separate entries. The MSc was completed in October 2026. The anchoring paper is listed as accepted for presentation.
+The thesis results and the ICSPIS 2026 conference paper appear in separate entries. The MSc was completed in October 2026. The anchoring paper is accepted, with a talk scheduled for December 2026.

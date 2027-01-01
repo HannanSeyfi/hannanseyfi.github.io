@@ -1,5 +1,29 @@
 <header class="page-intro"><p class="eyebrow">Selected software projects</p><h1>Built to be used.</h1><p class="lead">A selection of applications I’ve developed, from native Android software to local network control and game development.</p></header>
-<article class="software-project" id="vidfetch"><div class="project-emblem"><span class="glyph" aria-hidden="true">V↓</span><span class="emblem-label">01 / Android</span></div><div><div class="entry-header"><h2>VidFetch</h2><span class="date">September 2026</span></div><p>A native Android video downloader built with Kotlin and Jetpack Compose, powered by yt-dlp and FFmpeg.</p><p>The application supports on-device processing, resolution selection, and background downloads.</p><ul class="tag-list" aria-label="VidFetch technologies"><li>Kotlin</li><li>Jetpack Compose</li><li>yt-dlp</li><li>FFmpeg</li></ul><a class="text-link" href="https://github.com/HannanSeyfi/vidfetch-app">View source code <span aria-hidden="true">↗</span></a></div></article>
-<article class="software-project" id="remotedeck"><div class="project-emblem dark"><span class="glyph" aria-hidden="true">R↗</span><span class="emblem-label">02 / Windows</span></div><div><div class="entry-header"><h2>RemoteDeck</h2><span class="date">August 2026</span></div><p>A Windows remote-control application that lets phones and tablets send mouse, keyboard, text, and media commands over local Wi-Fi.</p><p>I implemented WebSocket control, device pairing and revocation, and touchpad gestures using C#, ASP.NET Core, and JavaScript.</p><ul class="tag-list" aria-label="RemoteDeck technologies"><li>C#</li><li>ASP.NET Core</li><li>JavaScript</li><li>WebSockets</li></ul><a class="text-link" href="https://github.com/HannanSeyfi/RemoteDeck">View source code <span aria-hidden="true">↗</span></a></div></article>
+<article class="software-project" id="remotedeck">
+  <div class="project-emblem dark"><span class="glyph" aria-hidden="true">R↗</span><span class="emblem-label">01 / Windows</span></div>
+  <div>
+    <div class="entry-header"><h2>RemoteDeck</h2><span class="date">August 2026</span></div>
+    <p>RemoteDeck streams a Windows desktop to a phone or tablet browser over local Wi-Fi. A paired device can switch monitors, control the live screen by touch or trackpad, type, control media, and transfer files in both directions.</p>
+    <p>I built the Windows host in C# and ASP.NET Core and the browser controls in JavaScript. The stream adapts to network conditions and sends only the parts of the screen that change.</p>
+    <ul class="tag-list" aria-label="RemoteDeck technologies"><li>C#</li><li>ASP.NET Core</li><li>JavaScript</li><li>WebSockets</li></ul>
+    <div class="actions">
+      <a class="text-link" href="https://github.com/HannanSeyfi/RemoteDeck">View source code <span aria-hidden="true">↗</span></a>
+      <a class="text-link" href="https://github.com/HannanSeyfi/RemoteDeck/releases/latest">Latest Windows release <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</article>
+<article class="software-project" id="vidfetch">
+  <div class="project-emblem"><span class="glyph" aria-hidden="true">V↓</span><span class="emblem-label">02 / Android</span></div>
+  <div>
+    <div class="entry-header"><h2>VidFetch</h2><span class="date">September 2026</span></div>
+    <p>VidFetch is a native Android video and audio downloader. Users can select playlist items, set a default quality for the batch, and choose a different resolution for individual videos.</p>
+    <p>I built the app with Kotlin and Jetpack Compose, using yt-dlp and FFmpeg to process media on the device. Two downloads can run in the background at once, each with its own progress, pause, resume, and cancel controls.</p>
+    <ul class="tag-list" aria-label="VidFetch technologies"><li>Kotlin</li><li>Jetpack Compose</li><li>yt-dlp</li><li>FFmpeg</li></ul>
+    <div class="actions">
+      <a class="text-link" href="https://github.com/HannanSeyfi/vidfetch-app">View source code <span aria-hidden="true">↗</span></a>
+      <a class="text-link" href="https://github.com/HannanSeyfi/vidfetch-app/releases/latest">Latest Android release <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</article>
 <article class="software-project" id="sibil"><div class="project-emblem neutral"><span class="glyph" aria-hidden="true">S↻</span><span class="emblem-label">03 / Game development</span></div><div><div class="entry-header"><h2>Sibil</h2><span class="date">June–December 2019</span></div><p>An Android mobile game inspired by fidget spinners, developed at Qolenj Company in Tehran and published on Cafe Bazaar.</p><p>I programmed the Unity game and coordinated its development.</p><ul class="tag-list" aria-label="Sibil technologies"><li>Unity</li><li>Android</li><li>Game programming</li><li>Project coordination</li></ul></div></article>
 <section class="editorial-section" aria-labelledby="research-software"><div class="section-label"><p class="eyebrow">Also building</p><h2 id="research-software">Research software</h2></div><div class="section-body"><h3>Reproducible LLM experiments</h3><p>My thesis repository contains the code behind my work on LLM unlearning: GPU training and evaluation workflows, versioned data, checkpoints, and experiment reports.</p><div class="actions"><a class="text-link" href="/research/">Read about the research <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/HannanSeyfi/unlearning-thesis">Explore the repository <span aria-hidden="true">↗</span></a></div></div></section>

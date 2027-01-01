@@ -33,7 +33,7 @@ Open `http://127.0.0.1:8000/`. Check the homepage and the research, projects, ex
 
 ## CV updates
 
-The 1 January 2027 PDF was compiled from `PhD/Hannan_Seyfi_CV_PhD_v5.tex` in Overleaf. For future edits, create a new version there, compile it, and replace `Hannan_Seyfi_CV.pdf` and the legacy `resume.pdf` with the same export. Update the HTML content and the visible update date in the shared layout and CV introduction.
+The 1 January 2027 PDF was compiled from `PhD/Hannan_Seyfi_CV_PhD_v6.tex` in Overleaf. For future edits, create a new version there, compile it, and replace `Hannan_Seyfi_CV.pdf` and the legacy `resume.pdf` with the same export. Update the HTML content and the visible update date in the shared layout and CV introduction.
 
 The existing `/projects/`, `/resume/`, `/Hannan_Seyfi_CV.pdf`, and `/resume.pdf` URLs remain available. `/resume/` now provides an accessible HTML CV with view and download links.
 

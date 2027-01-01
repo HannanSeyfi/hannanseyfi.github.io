@@ -457,7 +457,7 @@ li+li {
 .research-feature article {
   display:grid;
   grid-template-rows:subgrid;
-  grid-row:span 5;
+  grid-row:span 4;
 }
 .research-feature article > .eyebrow {
   font-size:.72rem;
@@ -467,7 +467,7 @@ li+li {
   margin-top:20px;
 }
 .research-feature article > p:not(.eyebrow) {
-  margin-bottom:24px;
+  margin-bottom:0;
 }
 .research-feature h3 {
   font-family:var(--serif);

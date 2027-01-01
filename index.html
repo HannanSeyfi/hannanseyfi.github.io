@@ -63,15 +63,55 @@
     <h1 id="home-title">Hannan Seyfi<span class="wordmark-dot" aria-hidden="true">.</span></h1>
     <p class="hero-statement">Understanding what language models remember, and how to make them forget.</p>
     <p class="hero-bio">I study machine unlearning and model editing in large language models, with an interest in privacy, knowledge preservation, and trustworthy AI. I completed my MSc in Computer Engineering at Khatam University in Tehran in October 2026.</p>
-    <p class="hero-bio">I am scheduled to present our <a href="/research/#anchoring-project">paper on how numbers and units shape anchoring in LLMs</a> at ICSPIS 2026 in Shahrood, Iran, in December 2026.</p>
+    <p class="hero-bio">In December 2026, I presented our work on <a href="/research/#anchoring-project">numerical anchoring in LLMs</a> at ICSPIS 2026.</p>
     <div class="actions"><a class="button" href="/research/">Explore my research <span aria-hidden="true">↗</span></a><a class="text-link" href="/Hannan_Seyfi_CV.pdf">View CV <span aria-hidden="true">↗</span></a></div>
   </div>
   <figure class="portrait"><img src="/picture.jpg" width="600" height="790" alt="Hannan Seyfi outdoors in Tehran" fetchpriority="high"><figcaption><span>Tehran, Iran</span><span class="availability">Seeking PhD opportunities</span></figcaption></figure>
 </section>
 <div class="interest-strip"><p class="eyebrow">Research interests</p><ul><li>Machine unlearning</li><li>Model editing</li><li>Trustworthy AI</li><li>Parameter-efficient adaptation</li></ul></div>
 <section class="section" aria-labelledby="featured-research">
-  <div class="section-heading"><div><p class="eyebrow"><span class="section-number">01</span> Current work</p><h2 id="featured-research">Learning to forget.</h2></div><a class="text-link" href="/research/">Research details <span aria-hidden="true">↗</span></a></div>
-  <div class="research-feature"><div><h3>Unlearning in large language models</h3><p>My MSc thesis examines how to remove targeted facts from an adapted language model while preserving the knowledge it should retain. I use a controlled synthetic benchmark to measure both sides of this trade-off.</p><ul class="tag-list" aria-label="Research tools"><li>Qwen2.5-0.5B-Instruct</li><li>LoRA / PEFT</li><li>PyTorch</li></ul><a class="text-link" href="https://github.com/HannanSeyfi/unlearning-thesis">Explore research code <span aria-hidden="true">↗</span></a></div><div class="benchmark"><p class="eyebrow">A controlled evaluation</p><div class="benchmark-numbers"><div><div class="benchmark-number">500</div><div class="benchmark-label">Synthetic facts<br>100 forget · 400 retain</div></div><div><div class="benchmark-number">1,500</div><div class="benchmark-label">Evaluation questions<br>Including held-out paraphrases</div></div></div><hr><p>Gradient ascent reduced held-out forget accuracy from <strong>92.5% to 34.0%</strong>, while retain accuracy fell from <strong>91.9% to 66.9%</strong>—a measured forgetting–utility trade-off.</p></div></div>
+  <div class="section-heading">
+    <div><p class="eyebrow"><span class="section-number">01</span> Selected research</p><h2 id="featured-research">What changes a model’s answer?</h2></div>
+    <a class="text-link" href="/research/">All research <span aria-hidden="true">↗</span></a>
+  </div>
+  <div class="research-feature">
+    <article>
+      <p class="eyebrow">MSc thesis · Khatam University</p>
+      <h3>Unlearning in large language models</h3>
+      <p>I trained a language model on synthetic facts, then tested how well it could forget specific facts while preserving the rest. I rephrased questions to see whether it could still recall what it had learned.</p>
+      <div class="benchmark">
+        <p class="eyebrow">Controlled evaluation</p>
+        <div class="benchmark-numbers">
+          <div><div class="benchmark-number">500</div><div class="benchmark-label">Synthetic facts<br>100 to forget · 400 to retain</div></div>
+          <div><div class="benchmark-number">1,500</div><div class="benchmark-label">Evaluation questions<br>Including paraphrases</div></div>
+        </div>
+        <hr>
+        <p>Gradient ascent reduced accuracy on rephrased questions about targeted facts from <strong>92.5% to 34.0%</strong>. Accuracy on retained facts also fell, from <strong>91.9% to 66.9%</strong>.</p>
+      </div>
+      <div class="actions">
+        <a class="text-link" href="/research/#thesis">Thesis results <span aria-hidden="true">↗</span></a>
+        <a class="text-link" href="https://github.com/HannanSeyfi/unlearning-thesis">Research code <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+    <article>
+      <p class="eyebrow">Conference paper · ICSPIS 2026</p>
+      <h3>12,000 Metres or 120 Kilometres?</h3>
+      <p>How much does the choice of unit affect a model’s estimate? Across 42,500 conversations, we tested how four Qwen3 models respond to different units and numerical anchors.</p>
+      <div class="benchmark">
+        <p class="eyebrow">Selvar River · Thinking off</p>
+        <div class="benchmark-numbers">
+          <div><div class="benchmark-number">12 km</div><div class="benchmark-label">Asked in metres</div></div>
+          <div><div class="benchmark-number">120 km</div><div class="benchmark-label">Asked in kilometres</div></div>
+        </div>
+        <hr>
+        <p>For the same fictional river, Qwen3-32B’s median length estimates differed by a factor of <strong>10</strong>. With thinking on, the gap narrowed to <strong>5×</strong> (20 km and 100 km).</p>
+      </div>
+      <div class="actions">
+        <a class="text-link" href="/research/#anchoring-project">Paper overview <span aria-hidden="true">↗</span></a>
+        <a class="text-link" href="/research/#unit-comparison">Compare estimates <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+  </div>
 </section>
 <section class="section" aria-labelledby="selected-projects">
   <div class="section-heading"><div><p class="eyebrow"><span class="section-number">02</span> Selected software</p><h2 id="selected-projects">From ideas to working systems.</h2></div><a class="text-link" href="/projects/">All projects <span aria-hidden="true">↗</span></a></div>
@@ -85,7 +125,7 @@
         <div><p class="eyebrow">Get in touch</p><h2>Let’s talk research.</h2><p>I’m seeking PhD opportunities in AI and machine learning. I’m especially interested in how language models retain, revise, and forget what they learn.</p></div>
         <a class="contact-link" href="mailto:hannanseyfi0@gmail.com">hannanseyfi0@gmail.com <span aria-hidden="true">↗</span></a>
       </div>
-      <div class="footer-bottom"><p>Hannan Seyfi · Tehran, Iran</p><div><a href="https://github.com/HannanSeyfi">GitHub <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/HannanSeyfi">LinkedIn <span aria-hidden="true">↗</span></a><a href="/Hannan_Seyfi_CV.pdf">CV (PDF) <span aria-hidden="true">↗</span></a></div><p>Updated 21 December 2026</p></div>
+      <div class="footer-bottom"><p>Hannan Seyfi · Tehran, Iran</p><div><a href="https://github.com/HannanSeyfi">GitHub <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/HannanSeyfi">LinkedIn <span aria-hidden="true">↗</span></a><a href="/Hannan_Seyfi_CV.pdf">CV (PDF) <span aria-hidden="true">↗</span></a></div><p>Updated 1 January 2027</p></div>
     </div>
   </footer>
 </body>
